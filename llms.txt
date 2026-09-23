@@ -37,5 +37,4 @@ Franklin, Oil City, Sugarcreek, Seneca, Cranberry, Emlenton, Meadville, Titusvil
 - Lead capture form for HVAC estimate requests
 - Furnace, AC, heat pump, and ductwork service descriptions for NW Pennsylvania homeowners
 - Homeowner guides and blog posts, including AC troubleshooting in summer heat and repair vs replace decisions
-- Testimonials from local homeowners
 - Service area coverage across 7 counties and 26 towns
