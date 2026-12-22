@@ -11,3 +11,10 @@
   for = "/sitemap.xml"
   [headers.values]
     Content-Type = "application/xml"
+
+# Send the old Netlify address to the real domain so Google keeps one copy of each page
+[[redirects]]
+  from = "https://nwpa-hvac-quotes.netlify.app/*"
+  to = "https://nwpa-hvac-quotes.net/:splat"
+  status = 301
+  force = true
